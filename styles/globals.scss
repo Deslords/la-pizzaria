@@ -1,0 +1,17 @@
+$primary: #c0392b;
+$bg: #f7f1e1;
+$accent: #2ecc71;
+*{box-sizing:border-box}
+body{font-family:system-ui,Arial;background:$bg;margin:0;color:#222}
+.container{max-width:960px;margin:0 auto;padding:16px}
+.hero{padding:40px 0;text-align:center}
+.btn{background:$primary;color:white;padding:10px 16px;border-radius:6px;text-decoration:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.card{background:white;padding:12px;border-radius:8px}
+.card img{width:100%;height:140px;object-fit:cover;border-radius:6px}
+.price{font-weight:bold;color:$primary}
+.filters button{margin-right:8px;padding:6px 10px}
+.filters .active{background:$primary;color:white}
+.order-form label{display:block;margin-bottom:8px}
+.menu-item{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.footer{color:white;padding:12px}

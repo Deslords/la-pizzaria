@@ -1,0 +1,1 @@
+Le projet est prêt pour Vercel. Connectez le repo à Vercel et déployez. Si besoin, exécutez `npm install` puis `npm run build`.

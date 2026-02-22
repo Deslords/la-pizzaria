@@ -1,0 +1,18 @@
+{
+  "categories": [
+    "Pizzas classiques",
+    "Pizzas spéciales",
+    "Entrées",
+    "Boissons"
+  ],
+  "items": [
+    {"id":1,"name":"Margherita","category":"Pizzas classiques","description":"Tomate, mozzarella, basilic","price":8.5,"image":"/images/margherita.jpg"},
+    {"id":2,"name":"Reine","category":"Pizzas classiques","description":"Jambon, champignons, mozzarella","price":9.5,"image":"/images/reine.jpg"},
+    {"id":3,"name":"4 Fromages","category":"Pizzas spéciales","description":"Mozzarella, gorgonzola, chèvre, emmental","price":11.0,"image":"/images/4fromages.jpg"},
+    {"id":4,"name":"Napolitaine","category":"Pizzas classiques","description":"Anchois, câpres, olives","price":10.0,"image":"/images/napolitaine.jpg"},
+    {"id":5,"name":"Pepperoni","category":"Pizzas spéciales","description":"Pepperoni épicé, mozzarella","price":10.5,"image":"/images/pepperoni.jpg"},
+    {"id":6,"name":"Végétarienne","category":"Pizzas spéciales","description":"Légumes grillés, fromage","price":9.5,"image":"/images/vegetarienne.jpg"},
+    {"id":7,"name":"Bruschetta","category":"Entrées","description":"Pain grillé, tomate, basilic","price":5.0,"image":"/images/bruschetta.jpg"},
+    {"id":8,"name":"Coca-Cola","category":"Boissons","description":"Canette 33cl","price":2.5,"image":"/images/coca.jpg"}
+  ]
+}

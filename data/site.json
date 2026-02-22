@@ -1,0 +1,9 @@
+{
+  "name": "La Pizzaria",
+  "tagline": "Les meilleures pizzas en ville",
+  "colors": {
+    "primary": "#c0392b",
+    "bg": "#f7f1e1",
+    "accent": "#2ecc71"
+  }
+}
